@@ -1,0 +1,89 @@
+2026-12-15 12:15:28.880 [INFO] Application started
+2026-12-15 12:15:28.946 [INFO] 38 items read from PC
+2026-12-15 12:15:28.950 [INFO] 38 items read from PC
+2026-12-15 12:15:34.685 [INFO] Android device connected: f8909d11
+2026-12-15 12:15:34.944 [INFO] 120 items read from Android
+2026-12-15 12:15:34.947 [INFO] 120 items read from Android
+2026-12-15 12:16:12.311 [INFO] 641 items read from Android
+2026-12-15 12:16:12.314 [INFO] 641 items read from Android
+2026-12-15 12:16:30.596 [INFO] 86 items read from Android
+2026-12-15 12:16:30.602 [INFO] 86 items read from Android
+2026-12-15 12:16:33.518 [INFO] 47 items read from Android
+2026-12-15 12:16:33.523 [INFO] 47 items read from Android
+2026-12-15 12:16:40.870 [INFO] 44 items read from PC
+2026-12-15 12:16:40.979 [INFO] 44 items read from PC
+2026-12-15 12:17:25.226 [INFO] 35 items read from PC
+2026-12-15 12:17:25.233 [INFO] 35 items read from PC
+2026-12-15 12:17:32.312 [INFO] 60 items read from PC
+2026-12-15 12:17:32.318 [INFO] 60 items read from PC
+2026-12-15 12:17:34.642 [INFO] 1 items read from PC
+2026-12-15 12:17:34.646 [INFO] 1 items read from PC
+2026-12-15 12:17:35.879 [INFO] 1 items read from PC
+2026-12-15 12:17:35.886 [INFO] 1 items read from PC
+2026-12-15 12:17:36.687 [INFO] 0 items read from PC
+2026-12-15 12:17:36.691 [INFO] 0 items read from PC
+2026-12-15 12:17:40.862 [INFO] Copying 3 item(s) from Android to PC
+2026-12-15 12:17:40.866 [INFO] Copying 3 item(s) from Android to PC
+2026-12-15 12:23:45.495 [INFO] Copying completed: 3 item(s)
+2026-12-15 12:23:45.558 [INFO] Copying completed: 3 item(s)
+2026-12-15 12:23:45.881 [INFO] 47 items read from Android
+2026-12-15 12:23:45.883 [INFO] 47 items read from Android
+2026-12-15 12:23:45.896 [INFO] 3 items read from PC
+2026-12-15 12:23:45.901 [INFO] 3 items read from PC
+2026-12-15 12:24:57.694 [INFO] Application closing
+2026-12-15 12:34:09.931 [INFO] Application started
+2026-12-15 12:34:10.045 [INFO] 3 items read from PC
+2026-12-15 12:34:10.053 [INFO] Android device connected: f8909d11
+2026-12-15 12:34:10.064 [INFO] 3 items read from PC
+2026-12-15 12:34:10.325 [INFO] 47 items read from Android
+2026-12-15 12:34:10.327 [INFO] 47 items read from Android
+2026-12-15 12:34:22.533 [INFO] 641 items read from Android
+2026-12-15 12:34:22.536 [INFO] 641 items read from Android
+2026-12-15 12:34:23.964 [INFO] 5 items read from Android
+2026-12-15 12:34:23.967 [INFO] 5 items read from Android
+2026-12-15 12:34:25.849 [INFO] 1 items read from Android
+2026-12-15 12:34:25.851 [INFO] 1 items read from Android
+2026-12-15 12:35:14.104 [INFO] 61 items read from PC
+2026-12-15 12:35:14.110 [INFO] 61 items read from PC
+2026-12-15 12:35:21.303 [INFO] 13 items read from PC
+2026-12-15 12:35:21.307 [INFO] 13 items read from PC
+2026-12-15 12:35:26.177 [INFO] 5 items read from Android
+2026-12-15 12:35:26.180 [INFO] 5 items read from Android
+2026-12-15 12:35:29.305 [INFO] Copying 1 item(s) from Android to PC
+2026-12-15 12:35:29.308 [INFO] Copying 1 item(s) from Android to PC
+2026-12-15 12:35:41.919 [INFO] Copying completed: 1 item(s)
+2026-12-15 12:35:41.920 [INFO] Copying completed: 1 item(s)
+2026-12-15 12:35:42.055 [INFO] 5 items read from Android
+2026-12-15 12:35:42.058 [INFO] 5 items read from Android
+2026-12-15 12:35:42.071 [INFO] 14 items read from PC
+2026-12-15 12:35:42.074 [INFO] 14 items read from PC
+2026-12-15 12:35:49.256 [INFO] Application closing
+2026-12-15 12:35:59.704 [INFO] Application started
+2026-12-15 12:35:59.772 [INFO] 14 items read from PC
+2026-12-15 12:35:59.775 [INFO] 14 items read from PC
+2026-12-15 12:35:59.787 [INFO] Android device connected: f8909d11
+2026-12-15 12:35:59.950 [INFO] 5 items read from Android
+2026-12-15 12:35:59.967 [INFO] 5 items read from Android
+2026-12-15 12:36:09.301 [INFO] 641 items read from Android
+2026-12-15 12:36:09.304 [INFO] 641 items read from Android
+2026-12-15 12:36:22.781 [INFO] 86 items read from Android
+2026-12-15 12:36:22.783 [INFO] 86 items read from Android
+2026-12-15 12:36:24.914 [INFO] 47 items read from Android
+2026-12-15 12:36:24.917 [INFO] 47 items read from Android
+2026-12-15 12:36:33.079 [INFO] 60 items read from PC
+2026-12-15 12:36:33.085 [INFO] 60 items read from PC
+2026-12-15 12:36:37.576 [INFO] 1 items read from PC
+2026-12-15 12:36:37.583 [INFO] 1 items read from PC
+2026-12-15 12:36:38.880 [INFO] 1 items read from PC
+2026-12-15 12:36:38.884 [INFO] 1 items read from PC
+2026-12-15 12:36:39.559 [INFO] 3 items read from PC
+2026-12-15 12:36:39.565 [INFO] 3 items read from PC
+2026-12-15 12:36:43.684 [INFO] Copying 5 item(s) from Android to PC
+2026-12-15 12:36:43.686 [INFO] Copying 5 item(s) from Android to PC
+2026-12-15 12:36:47.793 [INFO] Copying completed: 5 item(s)
+2026-12-15 12:36:47.793 [INFO] Copying completed: 5 item(s)
+2026-12-15 12:36:47.951 [INFO] 47 items read from Android
+2026-12-15 12:36:47.954 [INFO] 47 items read from Android
+2026-12-15 12:36:47.967 [INFO] 8 items read from PC
+2026-12-15 12:36:47.971 [INFO] 8 items read from PC
+2026-12-15 12:36:52.905 [INFO] Application closing

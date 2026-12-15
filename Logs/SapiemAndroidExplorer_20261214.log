@@ -1,0 +1,18 @@
+2026-12-14 00:17:34.145 [INFO] Application started
+2026-12-14 00:17:34.207 [INFO] 37 items read from PC
+2026-12-14 00:17:34.210 [INFO] 37 items read from PC
+2026-12-14 00:17:34.500 [INFO] Android device connected: f8909d11
+2026-12-14 00:17:34.705 [INFO] 14 items read from Android
+2026-12-14 00:17:34.722 [INFO] 14 items read from Android
+2026-12-14 00:17:42.340 [INFO] 120 items read from Android
+2026-12-14 00:17:42.343 [INFO] 120 items read from Android
+2026-12-14 00:17:52.319 [INFO] copy cancelled by user
+2026-12-14 00:17:54.694 [INFO] Moving 1 item(s) from Android to PC
+2026-12-14 00:17:54.695 [INFO] Moving 1 item(s) from Android to PC
+2026-12-14 00:17:58.915 [INFO] Moving completed: 1 item(s)
+2026-12-14 00:17:58.916 [INFO] Moving completed: 1 item(s)
+2026-12-14 00:17:59.111 [INFO] 119 items read from Android
+2026-12-14 00:17:59.116 [INFO] 119 items read from Android
+2026-12-14 00:17:59.135 [INFO] 38 items read from PC
+2026-12-14 00:17:59.138 [INFO] 38 items read from PC
+2026-12-14 00:18:07.910 [INFO] Application closing

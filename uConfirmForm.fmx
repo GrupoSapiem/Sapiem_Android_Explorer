@@ -1,0 +1,94 @@
+object frmConfirm: TfrmConfirm
+  Left = 0
+  Top = 0
+  Caption = 'Confirm'
+  ClientHeight = 170
+  ClientWidth = 480
+  Position = ScreenCenter
+  BorderStyle = None
+  WindowState = wsNormal
+  OnCreate = FormCreate
+  object TitleBarPanel: TLayout
+    Align = Top
+    Size.Width = 480.000000000000000000
+    Size.Height = 32.000000000000000000
+    OnMouseDown = TitleBarMouseDown
+    object TitleBarBackground: TRectangle
+      Align = Contents
+      Fill.Color = xFF2A313B
+      HitTest = False
+      Stroke.Kind = None
+    end
+    object TitleBarLabel: TLabel
+      Align = Left
+      Margins.Left = 12.000000000000000000
+      Margins.Top = 7.000000000000000000
+      Size.Width = 390.000000000000000000
+      Size.Height = 20.000000000000000000
+      StyledSettings = [Family, Style]
+      TextSettings.Font.Size = 13.000000000000000000
+      TextSettings.FontColor = xFFEAF2FF
+      Text = 'Confirm'
+      HitTest = False
+    end
+    object TitleBarClose: TButton
+      Align = Right
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 8.000000000000000000
+      Size.Width = 28.000000000000000000
+      Size.Height = 24.000000000000000000
+      StyleLookup = 'buttonstyle'
+      StyledSettings = [Style, FontColor]
+      OnClick = TitleBarCloseClick
+    end
+  end
+  object lblMessage: TLabel
+    Align = Client
+    Margins.Left = 20.000000000000000000
+    Margins.Top = 18.000000000000000000
+    Margins.Right = 20.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    Size.Width = 440.000000000000000000
+    Size.Height = 72.000000000000000000
+    WordWrap = True
+    Text = ''
+  end
+  object edtValue: TEdit
+    Align = Top
+    Margins.Left = 20.000000000000000000
+    Margins.Right = 20.000000000000000000
+    Size.Width = 440.000000000000000000
+    Size.Height = 32.000000000000000000
+    Visible = False
+    TabOrder = 0
+  end
+  object LayoutButtons: TLayout
+    Align = Bottom
+    Size.Width = 480.000000000000000000
+    Size.Height = 48.000000000000000000
+    object btnAccept: TButton
+      Align = Right
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Margins.Bottom = 10.000000000000000000
+      Size.Width = 110.000000000000000000
+      Size.Height = 28.000000000000000000
+      Text = 'Accept'
+      Default = True
+      TabOrder = 0
+      OnClick = btnAcceptClick
+    end
+    object btnCancel: TButton
+      Align = Right
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 12.000000000000000000
+      Margins.Bottom = 10.000000000000000000
+      Size.Width = 110.000000000000000000
+      Size.Height = 28.000000000000000000
+      Text = 'Cancel'
+      Cancel = True
+      TabOrder = 1
+      OnClick = btnCancelClick
+    end
+  end
+end

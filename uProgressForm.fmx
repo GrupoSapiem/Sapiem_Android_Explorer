@@ -1,0 +1,77 @@
+object frmProgress: TfrmProgress
+  Left = 0
+  Top = 0
+  Caption = 'Working...'
+  ClientHeight = 150
+  ClientWidth = 520
+  Position = ScreenCenter
+  BorderStyle = None
+  WindowState = wsNormal
+  OnCreate = FormCreate
+  object TitleBarPanel: TLayout
+    Align = Top
+    Size.Width = 520.000000000000000000
+    Size.Height = 32.000000000000000000
+    OnMouseDown = TitleBarMouseDown
+    object TitleBarBackground: TRectangle
+      Align = Contents
+      Fill.Color = xFF2A313B
+      HitTest = False
+      Stroke.Kind = None
+    end
+    object TitleBarLabel: TLabel
+      Align = Left
+      Margins.Left = 12.000000000000000000
+      Margins.Top = 7.000000000000000000
+      Size.Width = 430.000000000000000000
+      Size.Height = 20.000000000000000000
+      StyledSettings = [Family, Style]
+      TextSettings.Font.Size = 13.000000000000000000
+      TextSettings.FontColor = xFFEAF2FF
+      Text = 'Working...'
+      HitTest = False
+    end
+    object TitleBarClose: TButton
+      Align = Right
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 8.000000000000000000
+      Size.Width = 28.000000000000000000
+      Size.Height = 24.000000000000000000
+      StyleLookup = 'buttonstyle'
+      StyledSettings = [Style, FontColor]
+      OnClick = TitleBarCloseClick
+    end
+  end
+  object lblOperation: TLabel
+    Align = Client
+    Margins.Left = 20.000000000000000000
+    Margins.Top = 18.000000000000000000
+    Margins.Right = 20.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    Size.Width = 480.000000000000000000
+    Size.Height = 48.000000000000000000
+    WordWrap = True
+    Text = 'Working...'
+  end
+  object ProgressBar1: TProgressBar
+    Align = Top
+    Margins.Left = 20.000000000000000000
+    Margins.Right = 20.000000000000000000
+    Size.Width = 480.000000000000000000
+    Size.Height = 22.000000000000000000
+    Min = 0.000000000000000000
+    Max = 100.000000000000000000
+    Value = 0.000000000000000000
+  end
+  object btnCancel: TButton
+    Align = Bottom
+    Margins.Left = 200.000000000000000000
+    Margins.Bottom = 16.000000000000000000
+    Margins.Right = 200.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 28.000000000000000000
+    Text = 'Cancel'
+    TabOrder = 0
+    OnClick = btnCancelClick
+  end
+end

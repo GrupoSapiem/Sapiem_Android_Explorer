@@ -1,0 +1,682 @@
+object frmMain: TfrmMain
+  Left = 0
+  Top = 0
+  BorderStyle = None
+  Caption = 'Sapiem Android Explorer [build 4]'
+  ClientHeight = 771
+  ClientWidth = 1257
+  Position = DesktopCenter
+  WindowState = wsMaximized
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnClose = FormClose
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  OnMouseMove = FormMouseMove
+  OnMouseUp = FormMouseUp
+  OnResize = FormResize
+  DesignerMasterStyle = 0
+  object TitleBarPanel: TLayout
+    Align = Top
+    HitTest = True
+    Size.Width = 1257.000000000000000000
+    Size.Height = 32.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    OnDblClick = TitleBarDblClick
+    OnMouseDown = TitleBarMouseDown
+    object TitleBarBackground: TRectangle
+      Align = Contents
+      Fill.Color = xFF2A313B
+      HitTest = False
+      Size.Width = 1257.000000000000000000
+      Size.Height = 32.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+    end
+    object TitleBarLabel: TLabel
+      Align = Left
+      StyledSettings = [Family, Style]
+      Margins.Left = 12.000000000000000000
+      Position.X = 12.000000000000000000
+      Size.Width = 500.000000000000000000
+      Size.Height = 32.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 13.000000000000000000
+      TextSettings.FontColor = xFFEAF2FF
+      Text = 'Sapiem Android Explorer [build 5]'
+      OnDblClick = TitleBarDblClick
+    end
+    object TitleBarClose: TButton
+      Align = Right
+      StyledSettings = [Style, FontColor]
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 1225.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 28.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'buttonstyle'
+      OnClick = TitleBarCloseClick
+    end
+    object TitleBarMaximize: TButton
+      Align = Right
+      StyledSettings = [Style, FontColor]
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 1193.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 28.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'buttonstyle'
+      OnClick = TitleBarMaximizeClick
+    end
+    object TitleBarMinimize: TButton
+      Align = Right
+      StyledSettings = [Style, FontColor]
+      Margins.Top = 4.000000000000000000
+      Margins.Right = 4.000000000000000000
+      Margins.Bottom = 4.000000000000000000
+      Position.X = 1161.000000000000000000
+      Position.Y = 4.000000000000000000
+      Size.Width = 28.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'buttonstyle'
+      OnClick = TitleBarMinimizeClick
+    end
+  end
+  object TopToolbar: TToolBar
+    Padding.Left = 5.000000000000000000
+    Padding.Top = 7.000000000000000000
+    Padding.Right = 5.000000000000000000
+    Padding.Bottom = 7.000000000000000000
+    Position.Y = 32.000000000000000000
+    Size.Width = 1257.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object TitleLabel: TLabel
+      Align = Left
+      StyledSettings = [Family, Style, FontColor]
+      Margins.Left = 14.000000000000000000
+      Position.X = 19.000000000000000000
+      Position.Y = 7.000000000000000000
+      Size.Width = 280.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 15.000000000000000000
+      Text = 'Sapiem Android Explorer'
+    end
+    object lblDevice: TLabel
+      Align = Left
+      Margins.Left = 12.000000000000000000
+      Position.X = 311.000000000000000000
+      Position.Y = 7.000000000000000000
+      Size.Width = 260.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Device: searching...'
+    end
+    object cmbTheme: TComboBox
+      Align = Right
+      Items.Strings = (
+        'Light'
+        'Dark')
+      ItemIndex = 1
+      Margins.Right = 10.000000000000000000
+      Position.X = 1132.000000000000000000
+      Position.Y = 7.000000000000000000
+      Size.Width = 110.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      OnChange = cmbThemeChange
+    end
+    object chbLogging: TCheckBox
+      Align = Right
+      IsChecked = True
+      Margins.Top = 1.000000000000000000
+      Margins.Right = 12.000000000000000000
+      Position.X = 916.000000000000000000
+      Position.Y = 8.000000000000000000
+      Size.Width = 96.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      Text = 'Logging'
+      OnChange = chbLoggingChange
+    end
+    object btnLog: TButton
+      Align = Right
+      Margins.Right = 12.000000000000000000
+      Position.X = 824.000000000000000000
+      Position.Y = 7.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      Text = 'Log'
+      OnClick = btnLogClick
+    end
+    object btnCancelAll: TButton
+      Align = Right
+      Margins.Right = 12.000000000000000000
+      Position.X = 1024.000000000000000000
+      Position.Y = 7.000000000000000000
+      Size.Width = 96.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+      Text = 'Cancel'
+      OnClick = btnCancelAllClick
+    end
+  end
+  object LeftPanel: TLayout
+    Align = Left
+    Position.Y = 72.000000000000000000
+    Size.Width = 640.000000000000000000
+    Size.Height = 671.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    object LeftHeader: TLayout
+      Align = Top
+      Size.Width = 640.000000000000000000
+      Size.Height = 72.000000000000000000
+      Size.PlatformDefault = False
+      object LeftNavLayout: TLayout
+        Align = Top
+        Size.Width = 640.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        object lblAndroidTitle: TLabel
+          Align = LeftCenter
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 10.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 10.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 96.000000000000000000
+          Size.Height = 20.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 13.000000000000000000
+          Text = 'ANDROID'
+        end
+        object edtAndroidPath: TEdit
+          Touch.InteractiveGestures = [LongTap, DoubleTap]
+          Align = Client
+          TabOrder = 0
+          Text = '/sdcard'
+          Margins.Left = 6.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 6.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Size.Width = 354.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          OnKeyDown = PathKeyDown
+          OnEnter = PathEnter
+        end
+        object btnAndroidNewFolder: TButton
+          Align = Right
+          Hint = 'New folder (Ctrl+N)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 472.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          Text = '+'
+          OnClick = btnAndroidNewFolderClick
+        end
+        object btnAndroidRefresh: TButton
+          Align = Right
+          Hint = 'Refresh (F5)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 514.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 2
+          Text = 'R'
+          OnClick = btnAndroidRefreshClick
+        end
+        object btnAndroidRoot: TButton
+          Align = Right
+          Hint = 'Root'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 556.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 3
+          Text = '/'
+          OnClick = btnAndroidRootClick
+        end
+        object btnAndroidUp: TButton
+          Align = Right
+          Hint = 'Parent folder'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 598.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 4
+          Text = '^'
+          OnClick = btnAndroidUpClick
+        end
+      end
+      object LeftActionLayout: TLayout
+        Align = Client
+        Size.Width = 640.000000000000000000
+        Size.Height = 39.000000000000000000
+        Size.PlatformDefault = False
+        object lblAndroidBookmarks: TLabel
+          Align = Left
+          Margins.Left = 10.000000000000000000
+          Position.X = 10.000000000000000000
+          Size.Width = 72.000000000000000000
+          Size.Height = 39.000000000000000000
+          Size.PlatformDefault = False
+          Text = 'Bookmarks'
+        end
+        object cmbAndroidBookmarks: TComboBox
+          Align = Client
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Size.Width = 222.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          OnChange = BookmarkChange
+        end
+        object btnAndroidCopy: TButton
+          Align = Right
+          Hint = 'Copy selected items (F6)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 384.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          Text = 'Copy to PC  >'
+          OnClick = btnAndroidCopyClick
+        end
+        object btnAndroidMove: TButton
+          Align = Right
+          Hint = 'Move selected items (F7)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 512.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 120.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 2
+          Text = 'Move to PC  >'
+          OnClick = btnAndroidMoveClick
+        end
+        object btnAndroidRemoveBookmark: TButton
+          Align = Right
+          StyledSettings = [Style, FontColor]
+          Hint = 'Remove bookmark'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 348.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 28.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 3
+          OnClick = btnAndroidRemoveBookmarkClick
+        end
+        object btnAndroidAddBookmark: TButton
+          Align = Right
+          StyledSettings = [Style, FontColor]
+          Hint = 'Add bookmark'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 312.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 28.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 4
+          OnClick = btnAndroidAddBookmarkClick
+        end
+      end
+    end
+    object gridAndroid: TGrid
+      Align = Client
+      CanFocus = True
+      ClipChildren = True
+      Size.Width = 640.000000000000000000
+      Size.Height = 599.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      RowHeight = 24.000000000000000000
+      Options = [AlternatingRowBackground, ColumnResize, ColLines, RowLines, RowSelect, AlwaysShowSelection, Tabs, Header, HeaderClick]
+      OnHeaderClick = GridHeaderClick
+      OnDrawColumnCell = GridDrawColumnCell
+      OnGetValue = GridGetValue
+      OnCellClick = GridCellClick
+      OnCellDblClick = GridDblClick
+      Viewport.Width = 620.000000000000000000
+      Viewport.Height = 574.000000000000000000
+      object SelectColumn: TStringColumn
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 34.000000000000000000
+      end
+      object IconColumn: TImageColumn
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 30.000000000000000000
+      end
+      object NameColumn: TStringColumn
+        Header = 'Name'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 280.000000000000000000
+      end
+      object SizeColumn: TStringColumn
+        HorzAlign = Trailing
+        Header = 'Size'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 90.000000000000000000
+      end
+      object DateColumn: TStringColumn
+        Header = 'Date'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 140.000000000000000000
+      end
+    end
+  end
+  object RightPanel: TLayout
+    Align = Client
+    Size.Width = 617.000000000000000000
+    Size.Height = 671.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    object RightHeader: TLayout
+      Align = Top
+      Size.Width = 617.000000000000000000
+      Size.Height = 72.000000000000000000
+      Size.PlatformDefault = False
+      object RightNavLayout: TLayout
+        Align = Top
+        Size.Width = 617.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        object lblPcTitle: TLabel
+          Align = Left
+          StyledSettings = [Family, Style, FontColor]
+          Margins.Left = 10.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 10.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 60.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 13.000000000000000000
+          Text = 'PC'
+        end
+        object edtPcPath: TEdit
+          Touch.InteractiveGestures = [LongTap, DoubleTap]
+          Align = Client
+          TabOrder = 0
+          Margins.Left = 6.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 6.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Size.Width = 367.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          OnKeyDown = PathKeyDown
+          OnEnter = PathEnter
+        end
+        object btnPcNewFolder: TButton
+          Align = Right
+          Hint = 'New folder (Ctrl+N)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 449.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          Text = '+'
+          OnClick = btnPcNewFolderClick
+        end
+        object btnPcRefresh: TButton
+          Align = Right
+          Hint = 'Refresh (F5)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 491.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 2
+          Text = 'R'
+          OnClick = btnPcRefreshClick
+        end
+        object btnPcRoot: TButton
+          Align = Right
+          Hint = 'Root'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 533.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 3
+          Text = '/'
+          OnClick = btnPcRootClick
+        end
+        object btnPcUp: TButton
+          Align = Right
+          Hint = 'Parent folder'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 575.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 34.000000000000000000
+          Size.Height = 21.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 4
+          Text = '^'
+          OnClick = btnPcUpClick
+        end
+      end
+      object RightActionLayout: TLayout
+        Align = Client
+        Size.Width = 617.000000000000000000
+        Size.Height = 39.000000000000000000
+        Size.PlatformDefault = False
+        object lblPcBookmarks: TLabel
+          Align = Left
+          Margins.Left = 10.000000000000000000
+          Position.X = 10.000000000000000000
+          Size.Width = 72.000000000000000000
+          Size.Height = 39.000000000000000000
+          Size.PlatformDefault = False
+          Text = 'Bookmarks'
+        end
+        object cmbPcBookmarks: TComboBox
+          Align = Client
+          Margins.Left = 4.000000000000000000
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 4.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Size.Width = 159.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 0
+          OnChange = BookmarkChange
+        end
+        object btnPcCopy: TButton
+          Align = Right
+          Hint = 'Copy selected items (F6)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 321.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 140.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          Text = '<  Copy to Android'
+          OnClick = btnPcCopyClick
+        end
+        object btnPcMove: TButton
+          Align = Right
+          Hint = 'Move selected items (F7)'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 469.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 140.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 2
+          Text = '<  Move to Android'
+          OnClick = btnPcMoveClick
+        end
+        object btnPcRemoveBookmark: TButton
+          Align = Right
+          StyledSettings = [Style, FontColor]
+          Hint = 'Remove bookmark'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 285.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 28.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 3
+          OnClick = btnPcRemoveBookmarkClick
+        end
+        object btnPcAddBookmark: TButton
+          Align = Right
+          StyledSettings = [Style, FontColor]
+          Hint = 'Add bookmark'
+          Margins.Top = 6.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 6.000000000000000000
+          Position.X = 249.000000000000000000
+          Position.Y = 6.000000000000000000
+          Size.Width = 28.000000000000000000
+          Size.Height = 27.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 4
+          OnClick = btnPcAddBookmarkClick
+        end
+      end
+    end
+    object gridPc: TGrid
+      Align = Client
+      CanFocus = True
+      ClipChildren = True
+      Size.Width = 617.000000000000000000
+      Size.Height = 599.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      RowHeight = 24.000000000000000000
+      Options = [AlternatingRowBackground, ColumnResize, ColLines, RowLines, RowSelect, AlwaysShowSelection, Tabs, Header, HeaderClick]
+      OnHeaderClick = GridHeaderClick
+      OnDrawColumnCell = GridDrawColumnCell
+      OnGetValue = GridGetValue
+      OnCellClick = GridCellClick
+      OnCellDblClick = GridDblClick
+      Viewport.Width = 597.000000000000000000
+      Viewport.Height = 574.000000000000000000
+      object SelectColumn2: TStringColumn
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 34.000000000000000000
+      end
+      object IconColumn2: TImageColumn
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 30.000000000000000000
+      end
+      object NameColumn2: TStringColumn
+        Header = 'Name'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 280.000000000000000000
+      end
+      object SizeColumn2: TStringColumn
+        HorzAlign = Trailing
+        Header = 'Size'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 90.000000000000000000
+      end
+      object DateColumn2: TStringColumn
+        Header = 'Date'
+        HeaderSettings.TextSettings.WordWrap = False
+        ReadOnly = True
+        Size.Width = 140.000000000000000000
+      end
+    end
+  end
+  object StatusBar1: TStatusBar
+    Position.Y = 743.000000000000000000
+    ShowSizeGrip = True
+    Size.Width = 1257.000000000000000000
+    Size.Height = 28.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 4
+    object lblStatus: TLabel
+      Align = Client
+      Margins.Left = 10.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Size.Width = 1247.000000000000000000
+      Size.Height = 23.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Ready'
+    end
+  end
+end

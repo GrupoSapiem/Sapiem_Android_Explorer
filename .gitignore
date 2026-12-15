@@ -1,0 +1,29 @@
+﻿# >>> Sapiem GIT Tool - archivos excluidos (no editar esta seccion) >>>
+/adb.exe
+/Prompt.txt
+/Sapiem_Android_Explorer.rar
+/SapiemAndroidExplorer.~dsk
+/SapiemAndroidExplorer.dproj.local
+/SapiemAndroidExplorer.dsk
+/SapiemAndroidExplorer.dsv
+/SapiemAndroidExplorer.exe
+/SapiemAndroidExplorer.res
+/SapiemAndroidExplorer.rsm
+/Styles.RES
+/uAdb.dcu
+/uAppTypes.dcu
+/uConfirmForm.dcu
+/uIconProvider.dcu
+/uLogForm.dcu
+/uLogger.dcu
+/uMain.dcu
+/uProcessRunner.dcu
+/uProgressForm.dcu
+/uSettings.dcu
+/uTheme.dcu
+/uWorkers.dcu
+__history/
+__recovery/
+.sapiemgit.ini
+.sapiemgit.log
+# <<< Sapiem GIT Tool
